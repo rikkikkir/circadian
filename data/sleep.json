@@ -50726,5 +50726,22 @@
   "src": "api",
   "tsd": 7410,
   "type": "sleep"
+ },
+ {
+  "bedtime_end": "2026-12-04T04:39:21.000-07:00",
+  "bedtime_start": "2026-12-04T04:19:51.000-07:00",
+  "day": "2026-12-04",
+  "deep": 0,
+  "dur": 0.33,
+  "hr": 0.0,
+  "hrv": null,
+  "id": "03b4fe38-71c8-4026-b8b6-dbbc8cdb6512",
+  "light": 120,
+  "off": -420,
+  "rem": 0,
+  "score": null,
+  "src": "api",
+  "tsd": 120,
+  "type": "sleep"
  }
 ]
