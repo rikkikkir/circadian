@@ -50930,5 +50930,39 @@
   "src": "api",
   "tsd": 22260,
   "type": "long_sleep"
+ },
+ {
+  "bedtime_end": "2026-12-18T01:35:27.000-07:00",
+  "bedtime_start": "2026-12-18T01:06:27.000-07:00",
+  "day": "2026-12-18",
+  "deep": 0,
+  "dur": 0.48,
+  "hr": 0.0,
+  "hrv": null,
+  "id": "0a1cafc6-71fa-415f-ad88-ec0b0c7fbce2",
+  "light": 390,
+  "off": -420,
+  "rem": 0,
+  "score": null,
+  "src": "api",
+  "tsd": 390,
+  "type": "sleep"
+ },
+ {
+  "bedtime_end": "2026-12-18T08:56:27.000-07:00",
+  "bedtime_start": "2026-12-18T05:36:57.000-07:00",
+  "day": "2026-12-18",
+  "deep": 1380,
+  "dur": 3.33,
+  "hr": 89.5,
+  "hrv": 16,
+  "id": "3ef9c9b0-d73c-454f-ae65-9838170b5d03",
+  "light": 6180,
+  "off": -420,
+  "rem": 240,
+  "score": null,
+  "src": "api",
+  "tsd": 7800,
+  "type": "sleep"
  }
 ]
