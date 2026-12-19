@@ -50964,5 +50964,22 @@
   "src": "api",
   "tsd": 7800,
   "type": "sleep"
+ },
+ {
+  "bedtime_end": "2026-12-19T08:43:56.000-07:00",
+  "bedtime_start": "2026-12-19T01:32:56.000-07:00",
+  "day": "2026-12-19",
+  "deep": 3510,
+  "dur": 7.18,
+  "hr": 70.25,
+  "hrv": 41,
+  "id": "35c29490-d4b0-4d2e-b8bc-9bca3a8c4bec",
+  "light": 13080,
+  "off": -420,
+  "rem": 2640,
+  "score": null,
+  "src": "api",
+  "tsd": 19230,
+  "type": "long_sleep"
  }
 ]
