@@ -924,5 +924,27 @@
    "tsd": 35430,
    "type": "long_sleep"
   }
+ },
+ {
+  "captured_at": "2026-12-23T18:07:38+00:00",
+  "id": "b7c265d4-bbdb-4b6c-b9ec-899e6b9d2af6",
+  "kind": "revision",
+  "record": {
+   "bedtime_end": "2026-12-22T15:41:24.000-07:00",
+   "bedtime_start": "2026-12-22T01:06:42.000-07:00",
+   "day": "2026-12-22",
+   "deep": 4620,
+   "dur": 14.58,
+   "hr": 65.625,
+   "hrv": 46,
+   "id": "b7c265d4-bbdb-4b6c-b9ec-899e6b9d2af6",
+   "light": 26010,
+   "off": -420,
+   "rem": 9330,
+   "score": null,
+   "src": "api",
+   "tsd": 39960,
+   "type": "long_sleep"
+  }
  }
 ]
